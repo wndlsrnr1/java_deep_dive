@@ -1,0 +1,17 @@
+gradle 이라는 것은
+빌드 도구이다.
+dsl(domain specific language)  즉 groovy를 사용하여 구현한다.
+다른 빌드 도구보다 IoC 관점을 더 고려한다. 
+
+내가 생각한 단점: 
+dsl 이 왜필요함? 자바 언어로 구현하는 대상이 대상인데, dsl로 코들 어렵게 만드는거 아님?
+
+IoC라도 결국 내부구현을 알아야하는데, 
+내가 생각한 단점에 대한 해결책: 
+코틀린으로 구현함.
+
+궁금한점: 
+
+- gradle로 python manage.py makemigrations, showmigrations, migrate 구현할 수 있는지? 
+- 코드 영역이라는 것은 대부분의 관리가 될 것 같은데, 무엇을 관리할 수 있는 지
+- pytmon manage.py createadmin 이것도 할 수 있는 지? 
